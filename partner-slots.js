@@ -38,33 +38,11 @@
       cta: "Règles officielles Audit Énergétique →",
       fallbackUrl: "https://www.ecologie.gouv.fr/politiques-publiques/audit-energetique-reglementaire",
       isOfficialFallback: true
-    },
-    {
-      slot: "affilae-indy-lmnp",
-      tag: "Propriétaires Bailleurs / LMNP",
-      title: "Comptabilité LMNP & gestion travaux déductibles",
-      summary: "Suivez vos déficits fonciers doublés pour rénovation énergétique, amortissements LMNP et factures d'artisans RGE conformes Factur-X.",
-      cta: "Comparer les outils & PA conformes →",
-      fallbackUrl: "https://yannabadie.github.io/facturkit-2027/comparateur-pa-2026.html",
-      isOfficialFallback: true
-    },
-    {
-      slot: "none-facturkit-btp",
-      tag: "Artisans RGE & BTP",
-      title: "Artisans RGE : obligations Factur-X 2026–2027",
-      summary: "Réception électronique obligatoire depuis le 01/09/2026 et émission Factur-X 1.09.2 au 01/09/2027 (TVA 5,5 % rénovation énergétique, autoliquidation BTP).",
-      cta: "Voir nos 50 guides métiers & NAF BTP →",
-      fallbackUrl: "https://yannabadie.github.io/facturkit-2027/metiers/",
-      isOfficialFallback: true
     }
   ];
 
   var ECOSYSTEM_LINKS = {
     workerApiInfo: "https://github.com/yannabadie/observatoire-dpe-rge-france#écosystème--apis-développeurs-associés",
-    facturkitHome: "https://yannabadie.github.io/facturkit-2027/",
-    facturkitMetiers: "https://yannabadie.github.io/facturkit-2027/metiers/",
-    facturkitPlombier: "https://yannabadie.github.io/facturkit-2027/metiers/plombier-chauffagiste.html",
-    facturkitArtisan: "https://yannabadie.github.io/facturkit-2027/metiers/artisan-batiment-macon.html",
     apifyPartnerUrl: "https://apify.com/?fpr=zuvzfw"
   };
 

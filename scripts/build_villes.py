@@ -18,10 +18,7 @@ SITE_BASE = "https://yannabadie.github.io/observatoire-dpe-rge-france"
 LASTMOD = "2026-11-21"
 INDEXNOW_KEY = "f4c8e2a91b7d40369e5a2c8f1d6b3e90"
 API_WORKER_URL = "https://eu-public-intelligence-worker.eu-us-opendata-worker.workers.dev"
-FACTURKIT_URL = "https://yannabadie.github.io/facturkit-2027/"
-FACTURKIT_METIERS_URL = "https://yannabadie.github.io/facturkit-2027/metiers/"
 APIFY_PARTNER_URL = "https://apify.com/?fpr=zuvzfw"
-GUMROAD_CAHIER_FACTURX = "https://yannabadi.gumroad.com/l/facturx-2026-2027-cahier-pratique"
 GUMROAD_NOTION_FREELANCE = "https://yannabadi.gumroad.com/l/freelance-ei-france-2026-notion-cockpit"
 
 
@@ -43,7 +40,6 @@ def render_header(prefix: str) -> str:
         <a class="nav-link" href="{prefix}index.html#explorateur-live">Explorateur Live</a>
         <a class="nav-link" href="{prefix}villes/index.html">100 Villes</a>
         <a class="nav-link" href="{prefix}index.html#calendrier-passoires">Loi Climat 2025–2034</a>
-        <a class="nav-link" href="{FACTURKIT_METIERS_URL}" target="_blank" rel="noopener">Artisans Factur-X</a>
         <a class="btn-nav" href="{prefix}villes/index.html">Explorer les Villes</a>
       </nav>
     </div>
@@ -58,7 +54,6 @@ def render_footer(prefix: str) -> str:
         <a href="{prefix}index.html">Accueil</a> ·
         <a href="{prefix}villes/index.html">Annuaire 100 Villes</a> ·
         <a href="{prefix}sitemap.xml">Sitemap</a> ·
-        <a href="{FACTURKIT_URL}" target="_blank" rel="noopener">FacturKit 2027 (BTP &amp; TPE)</a> ·
         <a href="{APIFY_PARTNER_URL}" target="_blank" rel="noopener noreferrer sponsored">Apify Open-Data</a>
       </p>
       <p class="disclosure">Portail informatif indépendant en accès libre (Licence Ouverte v2.0). Les données live sont interrogées directement depuis votre navigateur sur les APIs publiques officielles ADEME et DINUM sans intermédiaire payant. Certains liens partenaires peuvent inclure un suivi affilié transparent (<code>rel="sponsored"</code>) sans aucun surcoût.</p>
@@ -71,15 +66,6 @@ def render_pro_b2b_resources() -> str:
           <h2 style="margin-top:30px;">Boîte à Outils Pro — Artisans RGE, Diagnostiqueurs &amp; API PropTech</h2>
           <p class="section-sub">Ressources prêtes à l'emploi pour les artisans certifiés RGE, diagnostiqueurs DPE et équipes PropTech (achat immédiat Gumroad TVA gérée, ou intégration API JSON en direct).</p>
           <div class="partner-grid">
-            <article class="partner-card">
-              <div>
-                <span class="badge-soft badge-pro">Cahier PDF 46 p. · 19 € · Gumroad</span>
-                <h3>Cahier Pratique Factur-X 2026–2027 (BTP &amp; RGE)</h3>
-                <p>Maîtrisez la réception obligatoire (en vigueur depuis le 01/09/2026), l'émission Factur-X 1.09.2 au 01/09/2027, la TVA 5,5 % rénovation énergétique, l'autoliquidation BTP et le choix de votre PA.</p>
-              </div>
-              <a class="btn-card" href="{GUMROAD_CAHIER_FACTURX}" target="_blank" rel="noopener noreferrer">Télécharger le Cahier Factur-X (19 €) →</a>
-            </article>
-
             <article class="partner-card">
               <div>
                 <span class="badge-soft badge-teal">Template Notion · 19 € · Gumroad</span>
@@ -106,14 +92,12 @@ def render_ecosystem_cta() -> str:
           <div>
             <h3>Développeurs, PropTech &amp; Artisans RGE : automatisez vos données &amp; votre conformité</h3>
             <p>
-              Intégrez nos données ADEME DPE (avec flag <code>isThermalSieve</code>) et BODACC via notre API JSON dédiée (<code>eu-public-intelligence-worker</code>), préparez votre conformité <strong>Factur-X 2026–2027</strong> (BTP / artisans RGE), ou automatisez vos extractions à grande échelle sur Apify.
+              Intégrez nos données ADEME DPE (avec flag <code>isThermalSieve</code>) et BODACC via notre API JSON dédiée (<code>eu-public-intelligence-worker</code>) ou automatisez vos extractions à grande échelle sur Apify.
             </p>
           </div>
           <div class="cta-actions">
             <a class="btn-teal" href="{API_WORKER_URL}/" target="_blank" rel="noopener">API ADEME DPE Live →</a>
-            <a class="btn-white" href="{GUMROAD_CAHIER_FACTURX}" target="_blank" rel="noopener noreferrer">Cahier Factur-X (19 €) →</a>
             <a class="btn-white" href="{GUMROAD_NOTION_FREELANCE}" target="_blank" rel="noopener noreferrer">Cockpit Notion EI (19 €) →</a>
-            <a class="btn-white" href="{FACTURKIT_METIERS_URL}" target="_blank" rel="noopener">Guides BTP Gratuit →</a>
             <a class="btn-white" href="{APIFY_PARTNER_URL}" target="_blank" rel="noopener noreferrer sponsored">Apify Open-Data →</a>
           </div>
         </div>"""

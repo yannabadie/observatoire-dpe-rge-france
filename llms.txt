@@ -12,7 +12,6 @@
 
 - [API ADEME DPE France sur RapidAPI Hub](https://rapidapi.com/YannAbadie/api/ademe-dpe-france-energy-ratings-api): API JSON normalisée (flag `isThermalSieve`, filtrage par code postal, commune et classe énergie).
 - [API Entreprises Françaises & DPE sur Apify Store](https://apify.com/?fpr=zuvzfw): Acteurs Pay-Per-Event pour l'extraction structurée SIRENE/RNE/BODACC/BOAMP.
-- [FacturKit 2027 — Guides Artisans BTP & Factur-X 2026–2027](https://yannabadie.github.io/facturkit-2027/metiers/): Outils hors-ligne gratuits et packs conformité BTP (`19 EUR` Cahier Pratique Factur-X / `19 EUR` Cockpit Notion EI France).
 
 ## Sources Officielles (Zéro Clé API, Licence Ouverte v2.0)
 

@@ -25,7 +25,6 @@ Le script génère de manière 100 % déterministe (Python 3 stdlib, zéro dépe
 ## Écosystème & APIs Développeurs Associés
 
 - **API JSON Unifiée ADEME DPE (Cloudflare Worker / Zyla / RapidAPI)** : `https://eu-public-intelligence-worker.eu-us-opendata-worker.workers.dev` (endpoint `/v1/ademe-dpe`, flag `isThermalSieve` + BODACC + OSV/CRA + openFDA + RTE Éco2mix)
-- **Artisans RGE & Entreprises BTP — Facturation Électronique 2026–2027** : [FacturKit 2027 — Guides BTP & Comparateur PA](https://yannabadie.github.io/facturkit-2027/metiers/)
 - **Automatisation & Extraction Open-Data à Grande Échelle** : [Apify Open-Data & MCP Actors](https://apify.com/?fpr=zuvzfw) *(lien partenaire)*
 
 ## Licence
